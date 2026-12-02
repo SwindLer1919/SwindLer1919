@@ -26,4 +26,4 @@ I'm a 3nd-year **Computer Engineering** student at **Manisa Celal Bayar Universi
 * 📫 Email: nazmiemirozer@gmail.com
 
 ---
-*Active member of MCBU Optimum Club | Organizing tech events & industrial trips.*
+

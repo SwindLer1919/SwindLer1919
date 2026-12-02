@@ -22,7 +22,7 @@ I'm a 3rd-year **Computer Engineering** student at **Manisa Celal Bayar Universi
 
 ## 🚀 Projects
 
-### 📨 [Spam Collector](https://github.com/EemirOzer/spam-collector)
+### 📨 [Spam Collector](https://github.com/SwindLer1919/spam-collector)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -34,14 +34,14 @@ I'm a 3rd-year **Computer Engineering** student at **Manisa Celal Bayar Universi
 - Training pipeline comparing four models (two Naive Bayes variants, Logistic Regression, LinearSVC) — the selected model reaches **99.0% accuracy** and **96.0% F1**.
 - REST API with FastAPI, message collection in SQLite, web UI in React; reproducible with **36 pytest tests**, **GitHub Actions CI** and **Docker Compose**.
 
-### 🛒 [E-Commerce-Application](https://github.com/EemirOzer/E-Commerce-Application)
+### 🛒 [E-Commerce-Application](https://github.com/SwindLer1919/E-Commerce-Application)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![OOP](https://img.shields.io/badge/OOP-6A5ACD?style=flat-square)
 
 - Console-based product and order management system built on an object-oriented Java architecture.
 - Database-independent data persistence using **Java Serialization**.
 
-### 🏥 [Hospital-Management-System](https://github.com/EemirOzer/Hospital-Management-System)
+### 🏥 [Hospital-Management-System](https://github.com/SwindLer1919/Hospital-Management-System)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=java&logoColor=white)
 
